@@ -1,0 +1,11 @@
+{
+  "input_data": {
+    "columns": ["tenure_months", "monthly_charge", "data_usage_gb", "support_calls", "contract_type"],
+    "index": [0, 1, 2],
+    "data": [
+      [46.0, 104.11, 6.8, 1.0, 2.0],
+      [38.0, 117.37, 6.74, 1.0, 1.0],
+      [4.0, 104.61, 30.5, 0.0, 0.0]
+    ]
+  }
+}

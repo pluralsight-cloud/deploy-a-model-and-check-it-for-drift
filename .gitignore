@@ -1,0 +1,4 @@
+# Notebook run outputs (traffic logs, drift_report.json)
+outputs/
+.ipynb_checkpoints/
+__pycache__/
