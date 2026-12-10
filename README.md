@@ -14,7 +14,6 @@ In the lab you register a churn model for Kestrel Mobile, a fictional Australian
 | `data/*.csv` | Training reference, holdout, launch-week and month-later customer data | Notebook |
 | `notebooks/drift-check.ipynb` | The drift-check notebook, with `# TODO (Task n)` cells for you to complete | Compute instance |
 | `solution/drift-check.ipynb` | The completed notebook, if you get stuck | Compute instance |
-| `infra/azuredeploy.json` | ARM template that creates the lab environment. The lab deploys it for you | Reference only |
 
 ## Get the files
 
